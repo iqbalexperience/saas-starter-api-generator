@@ -1,0 +1,13 @@
+onlyBuiltDependencies:
+  - '@prisma/client'
+  - '@prisma/engines'
+  - '@scarf/scarf'
+  - '@tailwindcss/oxide'
+  - '@tree-sitter-grammars/tree-sitter-yaml'
+  - core-js
+  - core-js-pure
+  - prisma
+  - sharp
+  - tree-sitter
+  - tree-sitter-json
+  - zenstack
